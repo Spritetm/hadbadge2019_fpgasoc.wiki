@@ -64,6 +64,8 @@ Things that need to be done
 * PIC: default software (Voja)
 * GPU: More rendering modes! tile renderer, multiple layers, sprites, ...
 * GPU: More 'knobs' for x-offset, y-offset, ...
+* CPU: Need to add Z80 and 6502 and figure out their interfaces
+* CPUs: Speed up bus infrastructure for moar speed
 * GPU: Amiga-like Copper, for cool hbl effects
 * GPU: HDMI: audio out
 * GPU: 3d-renderer?
