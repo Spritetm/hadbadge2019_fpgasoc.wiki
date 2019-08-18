@@ -3,6 +3,8 @@ Hackaday Supercon 2019 badge
 
 Hi! If you're sent here, you probably managed to get a prototype badge from Mike or someone else on the team, and (hopefully?) are willing to invest some time to make the badge more awesome, so everyone at the actual Supercon can have a good time playing around with it. Here, I'll jot down the intentions for the various aspects of the badge, the work that has already been done there, and the work that still needs to be done. If you're willing to pick up a certain item, or have a great idea for something else, don't hesitate to hit me up! I'm Sprite_tm on Freenode, or mail me at jeroen at spritesmods dot com.
 
+Note that the items in the ToDo-list are more-or-less ordered by priority. If you are going to pick anything, I'd really prefer it if you take something from the top of the list - the badge is pretty useless if it has e.g. a fully functional 3D-renderer, but no way to write code to access the flash or develop programs.
+
 Hardware
 ========
 
