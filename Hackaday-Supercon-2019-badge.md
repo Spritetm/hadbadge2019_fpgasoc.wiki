@@ -24,12 +24,12 @@ What works already?
 What needs to be done?
 ----------------------
 
-* Fix up board design with slightly thicker traces, so we won't get as much PCB issues (Done - Sprite_tm)
-* Add art-y silkscreen thingies to board
-* Fix up LCD area; LCD is kinda cramped now. (Done - Sprite_tm)
 * Cartridge prototyping board (pcb containing big proto area, cartridge connector, flash chip) needs to be designed
 * Loading from external cartridge needs to be implemented and tested
-* Add communications? (IrDA?) (WiP - Sprite_tm)
+* Add art-y silkscreen thingies to board
+* Fix up board design with slightly thicker traces, so we won't get as much PCB issues (Done - Sprite_tm)
+* Fix up LCD area; LCD is kinda cramped now. (Done - Sprite_tm)
+* Add communications? (IrDA?) (Done - Sprite_tm)
 
 FPGA load
 =========
@@ -39,7 +39,7 @@ Intentions
 
 When the FPGA boots up, it's an empty slate of gates. The first thing it does is to load up the configuration to 'morph itself' into whatever hardware the configuration prescribes. In the case of this badge, that configuration is a system-on-a-chip, in other words one or more microprocessor-cores with supporting peripherals.
 
-The SoC designed here is still in progress, but here's the main specs:
+The SoC designed here is still in progress, but here's the (partially tentative) main specs:
 * 2X RiscV core (PicoRV32) with hardware-accelerated multiplier
 * PIC16F84-style RISC core for fancy LED effects
 * Both Z80 as well as 6502 processors, for the old farts
