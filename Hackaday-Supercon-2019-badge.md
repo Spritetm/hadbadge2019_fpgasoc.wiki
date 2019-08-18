@@ -30,7 +30,7 @@ What needs to be done?
 * Fix up board design with slightly thicker traces, so we won't get as much PCB issues (Done - Sprite_tm)
 * Fix up LCD area; LCD is kinda cramped now. (Done - Sprite_tm)
 * Add communications? (IrDA?) (Done - Sprite_tm)
-* Battery - add reverse polarity protection
+* Battery - add reverse polarity protection (Done - Sprite_tm)
 
 FPGA load
 =========
