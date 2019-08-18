@@ -22,12 +22,12 @@ What works already?
 What needs to be done?
 ----------------------
 
-* Fix up board design with slightly thicker traces, so we won't get as much PCB issues
+* Fix up board design with slightly thicker traces, so we won't get as much PCB issues (Done - Sprite_tm)
 * Add art-y silkscreen thingies to board
-* Fix up LCD area; LCD is kinda cramped now.
+* Fix up LCD area; LCD is kinda cramped now. (Done - Sprite_tm)
 * Cartridge prototyping board (pcb containing big proto area, cartridge connector, flash chip) needs to be designed
 * Loading from external cartridge needs to be implemented and tested
-* Add communications? (IrDA?)
+* Add communications? (IrDA?) (WiP - Sprite_tm)
 
 FPGA load
 =========
@@ -61,13 +61,20 @@ Things that need to be done
 * Main cache: Add a way to flush a certain address range
 * RiscV: Add icache to speed up cpu
 * RiscV: Add atomic instructions for multi-threading?
-* PIC: default software (Voja)
+* PIC: default software (WiP - Voja)
+* SAO header: Add WS2801 support
+* SAO header: Add I2C
+* SAO header: Add 'DRM'.
+* ADC: Add HW SAR-ish ADC using adcref/lvds inputs
 * GPU: More rendering modes! tile renderer, multiple layers, sprites, ...
 * GPU: More 'knobs' for x-offset, y-offset, ...
-* CPU: Need to add Z80 and 6502 and figure out their interfaces
+* Z80: Find nice Verilog Z80 core and add
+* 6502: Find nice Verilog core and add
+* Z80/6502: Find a way to bankswitch main memory into 64K
 * CPUs: Speed up bus infrastructure for moar speed
+* Audio: Add support
 * GPU: Amiga-like Copper, for cool hbl effects
-* GPU: HDMI: audio out
+* Audio: Add HDMI support
 * GPU: 3d-renderer?
 
 Software: OS/IPL
@@ -91,6 +98,8 @@ Things that need to be done
 * Add application-level newlib libgloss that uses syscalls into IPL to handle things like FS and memory allocation
 * Add capability to load/change apps
 * Add nice package and build system so people can easily 
+* Audio: Add SW support (mod/wav renderer)
+
 
 Software: Menu/eyecandy/entertainment
 =====================================
@@ -127,5 +136,3 @@ Things that need to be done
 - Add hooks and commands for the hardware (graphics, leds, buttons)
 - Figure out USB-interface for debugging/writing programs (CDC_Eth, combined with lwip as tcp/ip stack?)
 - Write html5-based IDE
-
-
