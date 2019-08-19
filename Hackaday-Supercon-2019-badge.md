@@ -61,7 +61,7 @@ Things that need to be done
 ---------------------------
 * Psram: Use both chips, for more memory and speed
 * Psram: Run iface at 96MHz instead of 48MHz, for more speed
-* Main cache: Add a way to flush a certain address range
+* Main cache: Add a way to flush a certain address range (WiP - Sprite_tm)
 * RiscV: Add icache to speed up cpu
 * RiscV: Add atomic instructions for multi-threading?
 * PIC: default software (WiP - Voja)
