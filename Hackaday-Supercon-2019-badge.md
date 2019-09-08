@@ -24,9 +24,9 @@ What works already?
 What needs to be done?
 ----------------------
 
-* Cartridge prototyping board (pcb containing big proto area, cartridge connector, flash chip) needs to be designed
+* Cartridge prototyping board (pcb containing big proto area, cartridge connector, flash chip) needs to be designed (WiP - Sprite_tm)
 * Loading from external cartridge needs to be implemented and tested
-* Add art-y silkscreen thingies to board
+* Add art-y silkscreen thingies to board (Done - Sprite_tm)
 * Fix up board design with slightly thicker traces, so we won't get as much PCB issues (Done - Sprite_tm)
 * Fix up LCD area; LCD is kinda cramped now. (Done - Sprite_tm)
 * Add communications? (IrDA?) (Done - Sprite_tm)
@@ -53,13 +53,13 @@ The SoC designed here is still in progress, but here's the (partially tentative)
 Things that work
 ----------------
 
-* 8MiB of memory is accessible as main memory through cache (only 1 psram chip used)
+* 16MiB of memory is accessible as main memory through cache
 * GPU: Basic 4-bit framebuffer in main memory
 * GPU: Display over LCD and HDMI
 
 Things that need to be done
 ---------------------------
-* Psram: Use both chips, for more memory and speed
+* Psram: Use both chips, for more memory and speed (Done - Sprite_tm)
 * Psram: Run iface at 96MHz instead of 48MHz, for more speed
 * Main cache: Add a way to flush a certain address range (Done - Sprite_tm)
 * RiscV: Add icache to speed up cpu
@@ -91,15 +91,15 @@ After the SoC is loaded from flash, the processors of the system can boot. They 
 Things that work
 ----------------
 
-The bootloader is capable of loading and executing the IPL, although better error reporting could be implemented. The IPL itself already contains the flash driver, flash translation layer and fat filesystem drivers.
+The bootloader is capable of loading and executing the IPL, although better error reporting could be implemented. The IPL itself already contains the flash driver, flash translation layer and fat filesystem drivers. The IPL is capable of loading and executing elf-files and there is a syscall-ish interface between it and the application.
 
 
 Things that need to be done
 ---------------------------
 
-* Design a syscall interface
-* Add application-level newlib libgloss that uses syscalls into IPL to handle things like FS and memory allocation
-* Add capability to load/change apps
+* Design a syscall interface (Done-ish but not frozen - Sprite_tm)
+* Add application-level newlib libgloss that uses syscalls into IPL to handle things like FS and memory allocation (Done - Sprite_tm)
+* Add capability to load/change apps (Done - Sprite_tm)
 * Add nice package and build system so people can easily 
 * Audio: Add SW support (mod/wav renderer)
 
