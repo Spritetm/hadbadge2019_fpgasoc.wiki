@@ -20,17 +20,9 @@ What works already?
 -------------------
 
 * Proto2 board (HDMI, USB, power supply, LCD, LEDs) works, with a few small reworks.
+* Final boards have arrived in Pasadena and seem to function well!
+* Cartridge is designed and fabbed and in Pasadena as well.
 
-What needs to be done?
-----------------------
-
-* Cartridge prototyping board (pcb containing big proto area, cartridge connector, flash chip) needs to be designed (WiP - Sprite_tm)
-* Loading from external cartridge needs to be implemented and tested
-* Add art-y silkscreen thingies to board (Done - Sprite_tm)
-* Fix up board design with slightly thicker traces, so we won't get as much PCB issues (Done - Sprite_tm)
-* Fix up LCD area; LCD is kinda cramped now. (Done - Sprite_tm)
-* Add communications? (IrDA?) (Done - Sprite_tm)
-* Battery - add reverse polarity protection (Done - Sprite_tm)
 
 FPGA load
 =========
@@ -59,18 +51,13 @@ Things that work
 
 Things that need to be done
 ---------------------------
-* Psram: Use both chips, for more memory and speed (Done - Sprite_tm)
 * Psram: Run iface at 96MHz instead of 48MHz, for more speed
-* Main cache: Add a way to flush a certain address range (Done - Sprite_tm)
 * RiscV: Add icache to speed up cpu
 * RiscV: Add atomic instructions for multi-threading?
-* PIC: default software (WiP - Voja)
+* PIC: default software (WiP - Voja) (re-integrate)
 * SAO header: Add WS2801 support
 * SAO header: Add I2C
 * SAO header: Add 'DRM'.
-* ADC: Add HW SAR-ish ADC using adcref/lvds inputs
-* GPU: More rendering modes! tile renderer, multiple layers, sprites, ...
-* GPU: More 'knobs' for x-offset, y-offset, ...
 * Z80: Find nice Verilog Z80 core and add
 * 6502: Find nice Verilog core and add
 * Z80/6502: Find a way to bankswitch main memory into 64K
@@ -100,8 +87,7 @@ Things that need to be done
 * Design a syscall interface (Done-ish but not frozen - Sprite_tm)
 * Add application-level newlib libgloss that uses syscalls into IPL to handle things like FS and memory allocation (Done - Sprite_tm)
 * Add capability to load/change apps (Done - Sprite_tm)
-* Add nice package and build system so people can easily 
-* Audio: Add SW support (mod/wav renderer)
+* Audio: Add SW support (mod/wav renderer?)
 
 
 Software: Menu/eyecandy/entertainment
@@ -112,14 +98,7 @@ As the badge starts up, it shows a fancy intro screen and if it doesn't immediat
 Things that work
 ----------------
 
-* Errm... we have UGUI working and can display text that way?
-
-Things that need to be done
----------------------------
-
-* Write fancy menu application
-* Make fancy graphics and aimations
-* Make fancy apps
+* IPL is pretty complete by now.
 
 Software: BASIC
 ===============
